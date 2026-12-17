@@ -2,6 +2,10 @@
 
 A responsive, Java-focused DSA revision website with 16 modules, 194 flashcards, 61 coding patterns, 73 coding mistakes and 39 original practice MCQs. Includes a searchable Java collection/API reference and complexity sheet.
 
+## Live website
+
+[Open DSA Universe](https://saumi-dsa-sprint.truerat2048.chatgpt.site)
+
 ## Deploy on Vercel
 
 Import this repository as a new Vercel project. The included `vercel.json` uses static files in `dist/`; no dependencies, build commands, API keys or environment variables are required.
