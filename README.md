@@ -4,7 +4,7 @@ A responsive, Java-focused DSA revision website with 16 modules, 194 flashcards,
 
 ## Live website
 
-[Open DSA Universe](https://saumi-dsa-sprint.truerat2048.chatgpt.site)
+[Open DSA Universe](https://dsauniverse-1vxvmkxtk-saumyavhm-gmailcoms-projects.vercel.app/#home)
 
 ## Deploy on Vercel
 
